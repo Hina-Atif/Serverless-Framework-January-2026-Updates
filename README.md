@@ -58,10 +58,14 @@ functions:
         max: 5
 ---
 Deployment
-<img width="331" height="142" alt="image" src="https://github.com/user-attachments/assets/ca4271d7-b557-4ee4-b0fc-7ae04e657d64" />
+<img width="331" height="142" alt="image" src="https://github.com/user-attachments/assets/ca4271d7-b557-4ee4-b0fc-7ae04e657d64" /> 
+
+---
+
 npm install -g serverless
 serverless login
 serverless deploy
+
 ---
 Conclusion
 
